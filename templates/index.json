@@ -137,11 +137,7 @@
         "collections": [
           "all-products",
           "accessories",
-          "honor",
-          "iphone",
-          "realme",
-          "samsung",
-          "xiaomi"
+          "samsung"
         ],
         "layout": "carousel",
         "columns": 4,
