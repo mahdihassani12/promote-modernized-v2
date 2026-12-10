@@ -252,6 +252,7 @@
     },
     "modern_product_showcase_xgBMfY": {
       "type": "modern-product-showcase",
+      "disabled": true,
       "name": "Modern products",
       "settings": {
         "title": "Featured products",
