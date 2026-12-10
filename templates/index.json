@@ -136,8 +136,7 @@
         "text": "<p>Explore our latest smartphones, mobile devices, and accessories.</p>",
         "collections": [
           "all-products",
-          "accessories",
-          "samsung"
+          "accessories"
         ],
         "layout": "carousel",
         "columns": 4,
