@@ -455,6 +455,12 @@
     "modern_brand_logos_9NQYme": {
       "type": "modern-brand-logos",
       "blocks": {
+        "logo_3LwDDm": {
+          "type": "logo",
+          "settings": {
+            "link": ""
+          }
+        },
         "logo_mwCQKh": {
           "type": "logo",
           "settings": {
@@ -492,12 +498,14 @@
         }
       },
       "block_order": [
+        "logo_3LwDDm",
         "logo_mwCQKh",
         "logo_wF9Rfi",
         "logo_3MyBQY",
         "logo_TAexcQ",
         "logo_mdiERM"
       ],
+      "disabled": true,
       "name": "Modern brand logos",
       "settings": {
         "title": "The best brands in one place.",
