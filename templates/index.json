@@ -193,8 +193,8 @@
       "type": "full-width-banner",
       "name": "Full width banner",
       "settings": {
-        "desktop_image": "shopify://shop_images/BarBerry-iPhone-ad-banner-updated.webp",
-        "mobile_image": "shopify://shop_images/BarBerry-iPhone-ad-banner-mobile.webp",
+        "desktop_image": "shopify://shop_images/android-phone-banner.jpg",
+        "mobile_image": "shopify://shop_images/mobile_size.png",
         "desktop_height": 580,
         "mobile_height": 420,
         "desktop_position": "center",
