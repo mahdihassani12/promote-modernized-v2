@@ -289,6 +289,7 @@
         },
         "tab_f9g949": {
           "type": "tab",
+          "disabled": true,
           "settings": {
             "label": "{{ block.settings.collection.title }}",
             "collection": "realme"
@@ -296,6 +297,7 @@
         },
         "tab_cFG7gr": {
           "type": "tab",
+          "disabled": true,
           "settings": {
             "label": "{{ block.settings.collection.title }}",
             "collection": "honor"
