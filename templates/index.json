@@ -273,6 +273,13 @@
             "collection": "accessories"
           }
         },
+        "tab_jtQHzh": {
+          "type": "tab",
+          "settings": {
+            "label": "iPhone",
+            "collection": "iphone"
+          }
+        },
         "tab_pfqj8b": {
           "type": "tab",
           "settings": {
@@ -282,6 +289,7 @@
         },
         "tab_naYTVT": {
           "type": "tab",
+          "disabled": true,
           "settings": {
             "label": "{{ block.settings.collection.title }}",
             "collection": "xiaomi"
@@ -294,22 +302,14 @@
             "label": "{{ block.settings.collection.title }}",
             "collection": "realme"
           }
-        },
-        "tab_cFG7gr": {
-          "type": "tab",
-          "disabled": true,
-          "settings": {
-            "label": "{{ block.settings.collection.title }}",
-            "collection": "honor"
-          }
         }
       },
       "block_order": [
         "tab_FYhkki",
+        "tab_jtQHzh",
         "tab_pfqj8b",
         "tab_naYTVT",
-        "tab_f9g949",
-        "tab_cFG7gr"
+        "tab_f9g949"
       ],
       "name": "Modern product tabs",
       "settings": {
