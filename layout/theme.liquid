@@ -60,6 +60,21 @@
     {{ 'card-color-thumbnails.css' | asset_url | stylesheet_tag }}
     <script src="{{ 'card-color-thumbnails.js' | asset_url }}" defer></script>
     {%- endunless -%}
+    {% if request.page_type == 'collection' %}
+  <style>
+    /* Fix Arabic collection footer spacing */
+    html:lang(ar) main {
+      padding-bottom: 56px !important;
+    }
+
+    /* Mobile spacing */
+    @media screen and (max-width: 767px) {
+      html:lang(ar) main {
+        padding-bottom: 35px !important;
+      }
+    }
+  </style>
+{% endif %}
   </head>
 
   <body class="hdt-page-type-{{ request.page_type }}">
