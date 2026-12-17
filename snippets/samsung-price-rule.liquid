@@ -1,6 +1,6 @@
-{%- assign hide_samsung_prices = true -%}
+{%- assign hide_samsung_prices = false -%}
 
 {%- if hide_samsung_prices -%}
   {%- assign handles = product.collections | map: 'handle' -%}
-  {%- if handles contains 'samsung' -%}hide{%- endif -%}
+  {%- if handles contains 'samsung' -%}hide{%- endif -%} 
 {%- endif -%}
