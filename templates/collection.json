@@ -77,9 +77,7 @@
       "block_order": [
         "filter_KX6bJW"
       ],
-      "custom_css": [
-        "html[lang^=ar][dir=rtl] :is(.hdt-shipping,footer) {margin-top: 15px;}"
-      ],
+      "custom_css": [],
       "settings": {
         "show_description": true,
         "use_read_more": false,
