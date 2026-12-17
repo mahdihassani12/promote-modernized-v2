@@ -1,3 +1,7 @@
+{%- capture samsung_price_rule -%}
+  {%- render 'samsung-price-rule', product: product -%}
+{%- endcapture -%}
+{%- unless samsung_price_rule contains 'hide' -%}
 {%- comment -%}
   Renders a card price
 
@@ -111,3 +115,4 @@
 {%- if show_volume_note and product.quantity_price_breaks_configured? -%}
   <div class="hdt-volume-pricing-note">{{ 'products.product.volume_pricing.note' | t }}</div>
 {%- endif -%}
+{%- endunless -%}
